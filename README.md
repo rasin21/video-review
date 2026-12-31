@@ -48,9 +48,11 @@ Claude Code에 이렇게 말하면 됩니다.
 - 검수 화면은 내 컴퓨터 안에서만 열립니다(`127.0.0.1`).
 - 검수 기록은 작업 폴더의 `.video-review`와 홈 폴더의 `.video-review`에 저장됩니다.
 
-## 글꼴
+## 라이선스
 
-화면의 손글씨는 나눔손글씨 펜(Copyright 2010 NHN Corporation)이며 SIL Open Font License 1.1을 따릅니다. 전문은 [OFL.txt](OFL.txt)에 있습니다.
+스킬은 [MIT 라이선스](LICENSE)입니다. 저작권 표시와 라이선스 글을 남기면 누구나 고쳐 쓰고 다시 나눌 수 있습니다.
+
+단, 화면의 손글씨 글꼴은 나눔손글씨 펜(Copyright 2010 NHN Corporation)이며 SIL Open Font License 1.1을 따릅니다. 전문은 [OFL.txt](OFL.txt)에 있습니다.
 
 ## 만든 사람
 
